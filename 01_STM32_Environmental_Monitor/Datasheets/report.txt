@@ -1,0 +1,11 @@
+Plotted to 'C:\GIT_HUB\contributions\Kicad\STM\STM32_Environmental_Data_Acquisition-F_Cu.gbr'.
+Plotted to 'C:\GIT_HUB\contributions\Kicad\STM\STM32_Environmental_Data_Acquisition-B_Cu.gbr'.
+Plotted to 'C:\GIT_HUB\contributions\Kicad\STM\STM32_Environmental_Data_Acquisition-F_Paste.gbr'.
+Plotted to 'C:\GIT_HUB\contributions\Kicad\STM\STM32_Environmental_Data_Acquisition-B_Paste.gbr'.
+Plotted to 'C:\GIT_HUB\contributions\Kicad\STM\STM32_Environmental_Data_Acquisition-F_Silkscreen.gbr'.
+Plotted to 'C:\GIT_HUB\contributions\Kicad\STM\STM32_Environmental_Data_Acquisition-B_Silkscreen.gbr'.
+Plotted to 'C:\GIT_HUB\contributions\Kicad\STM\STM32_Environmental_Data_Acquisition-F_Mask.gbr'.
+Plotted to 'C:\GIT_HUB\contributions\Kicad\STM\STM32_Environmental_Data_Acquisition-B_Mask.gbr'.
+Plotted to 'C:\GIT_HUB\contributions\Kicad\STM\STM32_Environmental_Data_Acquisition-Edge_Cuts.gbr'.
+Created Gerber job file 'C:\GIT_HUB\contributions\Kicad\STM\STM32_Environmental_Data_Acquisition-job.gbrjob'.
+Info: Done.
